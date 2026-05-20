@@ -2,8 +2,8 @@
 
 
 
-let introdução = prompt("Olá aventureiro! Antes de começar essa aventura preciso que você me diga o seu nome.");
-alert("Bem-vindo " + introdução + "! Agora vamos começar a aventura!");
+let introducao = prompt("Olá aventureiro! Antes de começar essa aventura preciso que você me diga o seu nome.");
+alert("Bem-vindo " + introducao + "! Agora vamos começar a aventura!");
 
 
 alert("Aventureiro você é um grande guerreiro vinking que precisa derrotar os inimigos para proteger sua vila, mas para isso vc precisa escolher sua arma e sua armadura, escolha sabiamente para não morrer na primeira batalha! (você tem 10 pontos para gastar entre armas e armaduras)");
@@ -20,7 +20,7 @@ let danoAdaga = 4;
 // ESCOLHA ARMA 
 while (true) {
   let arma = prompt(
-    introdução + ", você começa essa aventura com uma arma nível um, qual deseja escolher?\n" +
+    introducao + ", você começa essa aventura com uma arma nível um, qual deseja escolher?\n" +
     " 1- Espada--5 pontos (dano: 8)" +
     "\n 2- Arco--7 pontos (dano: 16)" +
     "\n 3- Adaga--3 pontos (dano: 4)"
@@ -58,7 +58,7 @@ let defesaAco = 6;
 
 while(true) {
  let armadura = prompt(
-introdução + ", você também começa com uma armadura nível um, qual deseja escolher?\n" +
+ + introducao + ", você também começa com uma armadura nível um, qual deseja escolher?\n" +
 " 1- Armadura de couro--2 pontos (defesa: 2)" +
 "\n 2- Armadura de ferro--4 pontos (defesa: 4)" +
 "\n 3- Armadura de aço--6 pontos (defesa: 6)"
@@ -98,14 +98,14 @@ let defesaInimigo = 2;
 
 alert("Armadura escolhida:" + armaduraEscolhida + ". Pontos restantes: " + pontos);
 
-alert("Muito bem " + introdução + ", você escolheu a arma " + armaEscolhida + " e a armadura " + armaduraEscolhida + ". Agora vamos para a primeira batalha!"); 
+alert("Muito bem " + introducao + ", você escolheu a arma " + armaEscolhida + " e a armadura " + armaduraEscolhida + ". Agora vamos para a primeira batalha!"); 
 
 alert("Antes de começar saiba que você é um guerreiro nível 1 e tem 100 pontos de vida, caso durate a jornada esse pontos de vida zerarem a jornada sera encerrada")
 
 
-alert("Mas " + introdução + ", não se preocupe durante sua aventura seu nível e sua vida irão aumentar dependendo de suas escolhas e vitórias, porém cuidado pois os inimigos também ficarão mais fortes a cada batalha, então escolha sabiamente suas ações para sobreviver e proteger sua vila!");
+alert("Mas " + introducao + ", não se preocupe durante sua aventura seu nível e sua vida irão aumentar dependendo de suas escolhas e vitórias, porém cuidado pois os inimigos também ficarão mais fortes a cada batalha, então escolha sabiamente suas ações para sobreviver e proteger sua vila!");
 
-alert("Agora vamos começar, prepare-se para enfrentar os inimigos e proteger sua vila! Boa sorte, aventureiro " + introdução + "!");
+alert("Agora vamos começar, prepare-se para enfrentar os inimigos e proteger sua vila! Boa sorte, aventureiro " + introducao + "!");
 alert("Você está caminhando pela floresta quando de repente é atacado por um grupo de bandidos! Eles estão armados e prontos para lutar. O que você faz?");
 
 // BATALHA FASE 1
@@ -202,7 +202,7 @@ while (vida > 0 && vidaInimigo > 0) {
     if (vida <= 0) {
         alert("Você foi derrotado pelos bandidos... A vila está em perigo! Fim de jogo.");
     } else if (vidaInimigo <= 0) {
-        alert("Parabéns " + introdução + "! Você derrotou os bandidos e protegeu sua vila! Agora vamos continuar a aventura (você ganhou 24 pontos).");
+        alert("Parabéns " + introducao + "! Você derrotou os bandidos e protegeu sua vila! Agora vamos continuar a aventura (você ganhou 24 pontos).");
     }
 
     let continuar = prompt("Deseja continuar para a próxima batalha?\n1- Sim\n2- Não");
@@ -272,7 +272,7 @@ while (vida > 0 && vidaInimigo > 0) {
         let defesaTurnoJogador = 0;
         
 
-    let escolha = prompt(" Você avista o espiâo antes que ele te veja, assim, tendo uma vantagem em ataques furtivos e de fugir, o que deseja fazer " + introdução + "?\n" +
+    let escolha = prompt(" Você avista o espiâo antes que ele te veja, assim, tendo uma vantagem em ataques furtivos e de fugir, o que deseja fazer " + introducao + "?\n" +
 "1- Atacar furtivamente (mais dois pontos de dano)\n" +
 "2- Fugir(caso não consiga você pode tentar outra vez)\n" +
 "3- Defender"
@@ -307,7 +307,7 @@ while (vida > 0 && vidaInimigo > 0) {
         } else {
             let segundaRolagem = Math.floor(Math.random() * 10);
 
-            alert("Você tentou fugir, mas quase falhou! como você estava furtivo, guerreiro " + introdução + ", você tem uma segunda chance de fugir! (número sorteado: " + segundaRolagem + ")");
+            alert("Você tentou fugir, mas quase falhou! como você estava furtivo, guerreiro " + introducao + ", você tem uma segunda chance de fugir! (número sorteado: " + segundaRolagem + ")");
             if (segundaRolagem % 2 == 0) {
 
                 alert("Você conseguiu fugir com sucesso!");
@@ -356,7 +356,7 @@ while (vida > 0 && vidaInimigo > 0) {
     if (vida <= 0) {
         alert("Você foi derrotado! Game Over.");
     } else if (vidaInimigo <= 0) {
-        alert("Parabéns " + introdução + "! Você derrotou o espião e protegeu sua vila! Agora vamos continuar a aventura (você ganhou 30 pontos).");
+        alert("Parabéns " + introducao + "! Você derrotou o espião e protegeu sua vila! Agora vamos continuar a aventura (você ganhou 30 pontos).");
     }
 }
     alert("Agora vamos melhorar seus equipamentos e vida para a próxima batalha! Você tem 30 pontos para gastar entre melhorias de arma, armadura e vida. Escolha sabiamente!");
@@ -417,7 +417,7 @@ if (melhorarArmadura == "1" && pontos >= 18) {
         let defesaTurnoInimigo = 0;
         let defesaTurnoJogador = 0;
 
-    let escolha = prompt(" Você avista os guerreiros ao mesmo tempo que eles avistam você," + introdução + ", o que deseja fazer?\n" +
+    let escolha = prompt(" Você avista os guerreiros ao mesmo tempo que eles avistam você," + introducao + ", o que deseja fazer?\n" +
 "1- Atacar\n" +
 "2- Fugir\n" +
 "3- Defender"
@@ -476,7 +476,7 @@ if (melhorarArmadura == "1" && pontos >= 18) {
         alert("Parabéns " + introdução + "! Você derrotou os guerreiros e protegeu sua vila! Você é um verdadeiro herói!.");
         alert(+ introdução + ", você ganhou 40 pontos por essa vitória épica!")
     } else {
-        alert("A batalha continua! Lute com coragem, aventureiro " + introdução + "!");
+        alert("A batalha continua! Lute com coragem, aventureiro " + introducao + "!");
     }
 }
 
@@ -536,7 +536,7 @@ while (vida > 0 && vidaInimigo > 0) {
     let defesaTurnoInimigo = 0;
     let defesaTurnoJogador = 0; 
 
-    let escolha = prompt(" Você avista o líder inimigo ao mesmo tempo que ele avista você," + introdução + ", o que deseja fazer?\n" +
+    let escolha = prompt(" Você avista o líder inimigo ao mesmo tempo que ele avista você," + introducao + ", o que deseja fazer?\n" +
 "1- Atacar\n" +
 "2- Defender"
      )
@@ -577,7 +577,7 @@ while (vida > 0 && vidaInimigo > 0) {
     if (vida <= 0) {
         alert("Você foi derrotado! Game Over.");
     } else if (vidaInimigo <= 0) {
-        alert("Parabéns " + introdução + "! Você derrotou o líder inimigo e salvou sua vila! Agora você pode descansar guerreiro " + introdução + ".");
+        alert("Parabéns " + introducao + "! Você derrotou o líder inimigo e salvou sua vila! Agora você pode descansar guerreiro " + introdução + ".");
     } else {
         alert("A batalha continua! Lute com coragem, aventureiro " + introdução + "!");
     }
